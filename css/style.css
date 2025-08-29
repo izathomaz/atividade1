@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(4, 4, 53);
+}
+.logo {
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+}
+ nav{
+    justify-content: space-between;
+    font-size: 1.5rem;
+    color: beige;
+    padding: 25px;
+    align-items: center;
+}
+ul{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 30px;
+    list-style: none;/*tira as bolinhas do texto lista*/
+    gap: 25px;
+    align-items: center;
+    
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.texto h1{
+    color:rgb(216, 95, 44);
+    font-size: 8rem;
+}
+.texto p{
+    color:rgb(255, 255, 255);
+    font-size:25px;
+
+}
+.image img{
+    width: 40vw;
+}
